@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">AURORA</string>
+    <string name="title_activity_main">AURORA</string>
+    <string name="package_name">com.pithon.aurora</string>
+    <string name="custom_url_scheme">com.pithon.aurora</string>
+</resources>

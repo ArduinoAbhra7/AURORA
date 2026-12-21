@@ -1,0 +1,9 @@
+{
+  "appId": "com.pithon.aurora",
+  "appName": "AURORA",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  }
+}
