@@ -59,6 +59,16 @@ export default function ConnectionScreen({ ws, onConnected, onEnterSimulator }) 
     }, WS_CONNECT_TIMEOUT_MS);
   }, [clearWsTimeout, ws]);
 
+  // Auto-enter demo when ?demo=1 is passed in web URL
+  useEffect(() => {
+    if (!wifiInfo.native && typeof window !== 'undefined') {
+      const params = new URLSearchParams(window.location.search);
+      if (params.get('demo') === '1') {
+        onEnterSimulator();
+      }
+    }
+  }, [wifiInfo.native, onEnterSimulator]);
+
   // Initial permission request + periodic SSID polling
   useEffect(() => {
     let cancelled = false;
@@ -159,9 +169,21 @@ export default function ConnectionScreen({ ws, onConnected, onEnterSimulator }) 
         <img src={auroraLogo} alt="AURORA Health and Protection" className="preflight-logo" />
         <h2 className="preflight-heading">ROVER CONNECTION</h2>
         <p className="preflight-copy">
-          Connect your phone to your AURORA safety companion to monitor vitals, air quality, and fall protection.
+          {wifiInfo.native
+            ? 'Connect your phone to your AURORA safety companion to monitor vitals, air quality, and fall protection.'
+            : 'Web Demo Mode: test the full AURORA companion interface with simulated rover and wearable data, or connect locally on Android.'}
         </p>
       </div>
+
+      {!wifiInfo.native && (
+        <button
+          type="button"
+          className="btn btn-primary btn-full"
+          onClick={onEnterSimulator}
+        >
+          Launch Interactive Web Demo
+        </button>
+      )}
 
       {/* Step-by-step connection summary */}
       <div className="card">
