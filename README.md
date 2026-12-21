@@ -8,6 +8,9 @@ I built **AURORA** as a personal safety and health-monitoring system made of thr
 
 ![Hardware Architecture & Wiring Diagram](hardware/aurora_circuit_diagram.png)
 
+- **Live Web App Demo (Simulated Data):** https://aurora-escort-demo.vercel.app/?demo=1
+- **Android APKs:** [aurora-universal.apk](releases/aurora-universal.apk) *(all phones)* • [aurora-armeabi-v7a.apk](releases/aurora-armeabi-v7a.apk) *(32-bit ARM / Poco C31)*
+
 ---
 
 ## Repo Structure
