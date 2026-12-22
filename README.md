@@ -108,4 +108,4 @@ On SOS (`fall` or manual 3s hold), the app gives a 5-second cancel countdown bef
 ---
 
 ## Documentation & Photos
-- Full project photos, BOM PDF, wiring images and docs: [Google Drive Folder]([https://drive.google.com/drive/folders/1_WCmZwC9mUFwkVfgCcn4PNdhdeFxf0JP])
+- Full project photos, BOM PDF, wiring images and docs: [Google Drive Folder][https://drive.google.com/drive/folders/1_WCmZwC9mUFwkVfgCcn4PNdhdeFxf0JP]
