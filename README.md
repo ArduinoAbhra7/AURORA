@@ -92,3 +92,12 @@ Debug APKs (`armeabi-v7a`, `arm64-v8a`, `universal`) output to `app/android/app/
 
 ## Notes on Emergency Auto-Call
 On SOS (`fall` or manual 3s hold), the app gives a 5-second cancel countdown before calling the saved helpline number directly via Android `ACTION_CALL`, turns on speakerphone, and reads the alert + vitals aloud via `TextToSpeech` after a configurable ring delay. *(Standard Android restricts injecting audio straight into cellular call uplink, so speakerphone + TTS is used.)*
+
+---
+
+## Prototype Limitations & Safety
+- Educational prototype; not a certified medical device; readings are estimates.
+- Reactive navigation only; no SLAM or room mapping.
+- False positives/missed falls possible; thresholds are prototype settings.
+- Separate power rails with common ground; NOT galvanic isolation.
+- Never test emergency calling with a real emergency number.
