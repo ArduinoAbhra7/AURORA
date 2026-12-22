@@ -86,7 +86,7 @@ npx cap sync android
 cd android
 ./gradlew assembleDebug
 ```
-Debug APKs (`armeabi-v7a`, `arm64-v8a`, `universal`) output to `app/android/app/build/outputs/apk/debug/`.
+Debug APK (`universal`) output to `app/android/app/build/outputs/apk/debug/`.
 
 ---
 
@@ -101,3 +101,6 @@ On SOS (`fall` or manual 3s hold), the app gives a 5-second cancel countdown bef
 - False positives/missed falls possible; thresholds are prototype settings.
 - Separate power rails with common ground; NOT galvanic isolation.
 - Never test emergency calling with a real emergency number.
+
+- Test log: [test-log.md](test-log.md)
+- Changelog: [CHANGELOG.md](CHANGELOG.md)
