@@ -107,4 +107,4 @@ On SOS (`fall` or manual 3s hold), the app gives a 5-second cancel countdown bef
 ---
 
 ## AI Usage Disclosure
-AI tools were used for debugging assistance, documentation formatting, and code. All hardware design, wiring, assembly, testing, and final engineering decisions were performed by the me.
+AI tools were used for debugging assistance, documentation formatting, and code. All hardware design, wiring, assembly, testing, and final engineering decisions were performed by me.
