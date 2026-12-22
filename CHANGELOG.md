@@ -1,11 +1,11 @@
 # Changelog
 
-## v1.0-grand-finale
+## v1.0.0
 - Initial public firmware (ESP32 rover + ESP32-C3 band)
 - Custom React + Capacitor + native Java Android app
 - APK assets attached to GitHub Release
-- Real wiring photos and app screenshots added to /hardware
-- Honest test log added
+- Wiring diagrams in `hardware/`
+- Honest test log added (`test-log.md`)
 
 ## Unreleased
 - None
