@@ -13,19 +13,14 @@ I built **AURORA** as a personal safety and health-monitoring system made of thr
 
 ---
 
-## Repo Structure
-
-```text
-├── app/                         # React + Capacitor Android app source
-│   ├── src/                     # UI, WebSocket hook, Wi-Fi & SOS native bridges
-│   └── android/                 # Native Android project (RoverWifiPlugin + SosCallPlugin)
-├── firmware/
-│   ├── aurora_c3_band/          # ESP32-C3 wearable band sketch
-│   └── aurora_rover_wifi/       # ESP32 rover sketch (SoftAP + WebSocket + ESP-NOW RX)
-└── hardware/
-    ├── aurora_circuit_diagram.png
-    └── aurora_circuit_diagram.svg
-```
+## Repository Structure
+- `firmware/` — ESP32 rover and ESP32-C3 band firmware
+- `app/` — React + Capacitor Android app source and build
+- `hardware/` — wiring diagrams and circuit schematics
+- `releases/` — APK and build artifacts
+- `test-log.md` — verified checks and NOT YET MEASURED metrics
+- `CHANGELOG.md` — version history
+- `BOM.pdf` — component bill of materials
 
 ---
 
@@ -109,3 +104,8 @@ On SOS (`fall` or manual 3s hold), the app gives a 5-second cancel countdown bef
 
 ## Documentation & Photos
 - Full project photos, BOM PDF, wiring images and docs: [Google Drive Folder][https://drive.google.com/drive/folders/1_WCmZwC9mUFwkVfgCcn4PNdhdeFxf0JP]
+
+---
+
+## AI Usage Disclosure
+AI tools were used for debugging assistance, documentation formatting, and code. All hardware design, wiring, assembly, testing, and final engineering decisions were performed by the me.
