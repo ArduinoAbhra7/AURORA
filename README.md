@@ -104,3 +104,8 @@ On SOS (`fall` or manual 3s hold), the app gives a 5-second cancel countdown bef
 
 - Test log: [test-log.md](test-log.md)
 - Changelog: [CHANGELOG.md](CHANGELOG.md)
+
+---
+
+## Documentation & Photos
+- Full project photos, BOM PDF, wiring images and docs: [Google Drive Folder]([https://drive.google.com/drive/folders/1_WCmZwC9mUFwkVfgCcn4PNdhdeFxf0JP])
