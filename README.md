@@ -20,7 +20,6 @@ I built **AURORA** as a personal safety and health-monitoring system made of thr
 - `releases/` — APK and build artifacts
 - `test-log.md` — verified checks and NOT YET MEASURED metrics
 - `CHANGELOG.md` — version history
-- `BOM.pdf` — component bill of materials
 
 ---
 
